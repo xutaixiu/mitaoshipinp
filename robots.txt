@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xutaixiu.github.io/mitaoshipinp/sitemap.xml
